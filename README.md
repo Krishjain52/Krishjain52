@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m @Krishjain52  <br>- 👀 I’m interested in computer science, AI, and solving real-world problems with technology.  <br>- 🌱 I’m currently learning data structures, algorithms, and artificial intelligence.  <br>- 💞️ I’m looking to collaborate on AI-driven projects and innovative tech solutions.  <br>- 📫 How to reach me: jainm8465@gmail.com  <br>- 😄 Pronouns: they/them (or your preferred pronouns)  <br>- ⚡ Fun fact: I love solving puzzles and am a huge fan of sci-fi movies! 
+👋 Hi, I’m @Krish Jain  <br>- 👀 I’m interested in computer science, AI, and solving real-world problems with technology.  <br>- 🌱 I’m currently learning data structures, algorithms, and artificial intelligence.  <br>- 💞️ I’m looking to collaborate on AI-driven projects and innovative tech solutions.  <br>- 📫 How to reach me: jainm8465@gmail.com  <br>- 😄 Pronouns: they/them (or your preferred pronouns)  <br>- ⚡ Fun fact: I love solving puzzles and am a huge fan of sci-fi movies! 
 
 
 ## 🌐 Socials:
