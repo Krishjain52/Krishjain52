@@ -21,13 +21,19 @@
 
 ---
 
-## 💫 About Me
+## About Me
 
-- 👀 I'm interested in **computer science, AI**, and **solving real-world problems with technology**
-- 🌱 Currently learning **data structures, algorithms** and **artificial intelligence**
-- 💞️ Looking to collaborate on **AI-driven projects** and **innovative tech solutions**
-- 📫 Reach me at **jainm8465@gmail.com**
-- ⚡ Fun fact: I love solving puzzles and I'm a huge sci-fi movie fan 🎬
+**Professional AI vibe coder.** *(Kidding. Or am I?)*
+
+- I build AI things that solve real-world problems, and sometimes the AI even lets me take the credit.
+- Currently grinding **data structures & algorithms**, because "I'd just ask the AI" is apparently not a valid interview answer.
+- Deep into **artificial intelligence**: teaching machines to think while I'm still figuring out how to think before I push to main.
+- Fluent in Python, JavaScript, TypeScript, and reading error messages I was never meant to understand.
+- Puzzle solver and sci-fi addict, which explains why every bug feels like a mystery set in 2049.
+- Open to collaborating on **AI-driven projects**. You bring the idea; I'll bring the questionable commit messages.
+- Reach me at **jainm8465@gmail.com**. I reply faster than my code compiles.
+
+> *"There are only two hard things in Computer Science: cache invalidation, naming things, and off-by-one errors."*
 
 ---
 
